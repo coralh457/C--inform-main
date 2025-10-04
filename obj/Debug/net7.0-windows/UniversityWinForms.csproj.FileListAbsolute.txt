@@ -1,0 +1,14 @@
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\bin\Debug\net7.0-windows\UniversityWinForms.exe
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\bin\Debug\net7.0-windows\UniversityWinForms.deps.json
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\bin\Debug\net7.0-windows\UniversityWinForms.runtimeconfig.json
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\bin\Debug\net7.0-windows\UniversityWinForms.dll
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\bin\Debug\net7.0-windows\UniversityWinForms.pdb
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.AssemblyInfoInputs.cache
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.AssemblyInfo.cs
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.csproj.CoreCompileInputs.cache
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.dll
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\refint\UniversityWinForms.dll
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.pdb
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\UniversityWinForms.genruntimeconfig.cache
+C:\Users\coral\Downloads\c--winform-main\c--winform-main\obj\Debug\net7.0-windows\ref\UniversityWinForms.dll

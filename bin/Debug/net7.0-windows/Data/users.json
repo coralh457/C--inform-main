@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "123456789",
+    "Username": "\u05E7\u05D5\u05E8\u05DC \u05D4",
+    "Email": "coralh457@gmail.com",
+    "Role": "Student",
+    "PicturePath": null,
+    "LastLogin": "2025-10-04T14:35:31.1852131+03:00",
+    "PasswordHash": "MvO9uq1SAULZc7NgzCBNO9DtBxOJ6ENfEkFwMBgBT1w=",
+    "PhoneNumber": "0501234567",
+    "Age": 18,
+    "ProgramId": "",
+    "Specialization": "",
+    "TotalCredits": 0,
+    "CoursesTeaching": []
+  }
+]
